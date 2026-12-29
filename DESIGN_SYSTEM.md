@@ -2,7 +2,7 @@
 
 ## Identity
 
-The slanted JC and blue period repeat the angle of the brush stroke behind Jossy’s photograph. The portrait can switch between the photograph and a 3D bust carved out of signal lines (`src/sculpture.js`), which turns towards the cursor. The bust is an abstract figure, not a likeness. The two swap every six seconds until the visitor uses the button. Keep the original photo and clip path together. A different portrait will need a different outline.
+The slanted JC and blue period repeat the angle of the brush stroke behind Jossy’s photograph. The portrait can switch between the photograph and a 3D bust carved out of signal lines (`src/sculpture.js`), which turns towards the cursor. The bust is an abstract figure, not a likeness. The two swap every six seconds until the visitor uses the button. The photograph is black and white in both themes. Keep the original photo and clip path together. A different portrait will need a different outline.
 
 ## Tokens
 

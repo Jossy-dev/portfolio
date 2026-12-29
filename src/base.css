@@ -410,11 +410,12 @@ em {
   width: 100%;
   overflow: visible;
 }
+.photo {
+  filter: grayscale(1) contrast(1.16) brightness(1.08);
+  transition: opacity 0.35s;
+}
 [data-theme="dark"] .photo {
   filter: grayscale(1) contrast(1.06) brightness(1.22);
-}
-.photo {
-  transition: opacity 0.35s;
 }
 .photo-layer,
 .print {
