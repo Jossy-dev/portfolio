@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Jossy Chidi - Software Engineer Resume</title>
+<style>
+  @page { size: Letter; margin: .55in .6in .5in; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #1c2623; font: 9.3pt/1.33 Helvetica, Arial, sans-serif; }
+  h1 { margin: 0; font-size: 23pt; line-height: 1.1; }
+  .headline { margin: 2pt 0 3pt; color: #23513f; font-weight: 700; font-size: 9.6pt; }
+  .contact { margin: 0; font-size: 8.6pt; }
+  h2 { margin: 8.5pt 0 3pt; color: #23513f; font-size: 11pt; text-transform: uppercase; break-after: avoid; }
+  h3 { margin: 5pt 0 1.5pt; font-size: 9.6pt; break-after: avoid; }
+  p { margin: 0; }
+  ul { margin: 0; padding-left: 11pt; }
+  li { margin-bottom: 1.3pt; break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+</style>
+</head>
+<body>
+<h1>Jossy Chidi</h1>
+<p class="headline">SOFTWARE ENGINEER | FULL STACK | PLATFORM &amp; CLOUD | SECURITY | APPLIED AI</p>
+<p class="contact">Calgary, AB, Canada | +1 (825) 526-2848 | <a href="mailto:hello@jossychidi.tech">hello@jossychidi.tech</a> | <a href="https://jossychidi.tech">jossychidi.tech</a> | <a href="https://github.com/Jossy-dev">github.com/Jossy-dev</a> | <a href="https://linkedin.com/in/jossy-chidi">linkedin.com/in/jossy-chidi</a></p>
+
+<h2>Professional Summary</h2>
+<p>Software Engineer with 4+ years of experience building and supporting production web applications, REST APIs, asynchronous services, and cloud platforms. Engineering Lead at ViroVanta, a live malware and phishing scanner, and independent builder of two launched products: Callstrix, a bilingual AI phone receptionist with paying customers, and JoStrix, a managed Redis-compatible database platform. Takes products from requirements through architecture, development, testing, deployment, and incident response.</p>
+
+<h2>Technical Skills</h2>
+<ul>
+<li><b>Languages &amp; full stack:</b> Python, TypeScript, JavaScript, SQL, Bash; React, Next.js, Tailwind CSS; Node.js, Express, Fastify, Django REST Framework, Flask</li>
+<li><b>APIs &amp; async systems:</b> REST APIs, OpenAPI, signed webhooks, third-party integrations, BullMQ, Kafka, background workers, retries, WebSockets</li>
+<li><b>Data &amp; infrastructure:</b> PostgreSQL, Prisma, MongoDB, Supabase, Redis/Valkey; AWS, Azure, Docker, Kubernetes, Linux/Ubuntu, Caddy, systemd, GitHub Actions, CI/CD</li>
+<li><b>Security:</b> ClamAV, YARA, STIX, phishing detection, process and container isolation, RBAC, scoped API keys, encryption, rate limiting, Wazuh</li>
+<li><b>Applied AI:</b> Claude, OpenAI, and DeepSeek APIs, tool calling, structured outputs, output validation, voice AI, AI coding agents</li>
+<li><b>Quality &amp; practices:</b> Vitest, Testing Library, Supertest, unit and integration testing, TDD, code review, root-cause analysis, SOLID, Agile, Git/GitHub, Jira, Confluence, Zendesk</li>
+</ul>
+
+<h2>Professional Experience</h2>
+<h3>Engineering Lead | ViroVanta (Cybersecurity) | virovanta.com | Feb 2026 - Present</h3>
+<ul>
+<li>Lead architecture, development, production operation, and post-release support of a live scanner for files, links, and websites; guide, mentor, and review code for a team of 3 to 5 contributors.</li>
+<li>Designed asynchronous scan processing with Node.js, Express, BullMQ, and Redis, handling retries and failures without blocking the API.</li>
+<li>Combined ClamAV, YARA rules, and custom checks, and isolated each scan in a separate, locked-down process so a dangerous file cannot reach the application.</li>
+<li>Built phishing detection covering redirect tracing, domain age, hosting and certificate checks, and brand-impersonation signals.</li>
+<li>Built a documented public REST API with scoped API keys, quotas, batch link scans, and webhooks signed with HMAC-SHA256.</li>
+<li>Built scheduled monitoring that rechecks links and websites and notifies users when a verdict changes, and an AI Deep scan in which Claude analyzes website content.</li>
+<li>Run the platform on a self-managed Ubuntu server with Caddy and systemd; built health checks and diagnostics that catch dependency, queue, and worker failures early.</li>
+<li>Investigate incidents across application, API, queue, data, network, and infrastructure layers; fix root causes and verify recovery.</li>
+</ul>
+
+<h3>Founder | Callstrix (AI Phone Receptionist SaaS) | callstrix.com | 2026 - Present</h3>
+<ul>
+<li>Designed, built, and launched a bilingual (English/French) AI phone receptionist independently; live with paying customers.</li>
+<li>Built Claude API tool calling with argument validation, server-side tenant permissions, webhook signature verification, and usage and cost tracking.</li>
+<li>Built appointment booking through Google and Outlook calendars, message taking, email call summaries, and live transfer to an on-call team.</li>
+<li>Designed for privacy: transcripts and summaries stored in Canada, no audio recordings kept, and customer-controlled retention and deletion.</li>
+</ul>
+
+<h3>Independent Product | JoStrix (Managed Valkey Databases) | jostrix.com | Apr 2026 - Present</h3>
+<ul>
+<li>Built and launched a multi-tenant cloud platform where developers create Redis-compatible databases and connect over TLS or through a REST API, using Next.js, TypeScript, Fastify, PostgreSQL, and Docker.</li>
+<li>Automated provisioning with BullMQ and Docker, isolating each database in a non-root, read-only container with memory, CPU, and process limits.</li>
+<li>Built usage metering that samples each database every 30 seconds, tracking commands, bandwidth, memory, and p95/p99 latency.</li>
+<li>Secured the platform with role-based access control, scoped API keys, AES-256-GCM credential encryption, CSRF protection, and audit logs.</li>
+<li>Automated single-command deployments with health checks, database migrations, and verified daily backups with tested restores.</li>
+</ul>
+
+<h3>Software Engineer | Rexera (Real Estate Technology) | Jan 2024 - Jun 2024</h3>
+<ul>
+<li>Built and supported production React and Python/Flask applications, REST APIs, database-backed workflows, and third-party integrations for real estate transactions.</li>
+<li>Built unit and integration test suites reaching approximately 90% coverage.</li>
+<li>Supported AWS and Kubernetes deployments, improving scalability, reliability, and uptime.</li>
+<li>Reproduced production failures, traced them across frontend, API, data, and infrastructure, and worked on durable fixes.</li>
+</ul>
+
+<h3>Software Engineer Intern | Rexera (Real Estate Technology) | Jun 2023 - Dec 2023</h3>
+<ul>
+<li>Developed Python/Flask REST APIs, React features, integrations, and automated tests, applying SOLID principles and modular design.</li>
+<li>Helped senior engineers diagnose live incidents.</li>
+</ul>
+
+<h3>Full Stack Developer Intern | Tradift (E-commerce) | Mar 2021 - Apr 2023</h3>
+<ul>
+<li>Built customer-facing features, authentication flows, and REST APIs with React, Django, and Django REST Framework.</li>
+<li>Optimized SQL queries and schemas, cutting response times by approximately 25%.</li>
+<li>Integrated third-party social/content APIs and other external services.</li>
+</ul>
+
+<h2>Selected Projects</h2>
+<ul>
+<li><b>EDSU Medical Students Association platform, Technical Lead:</b> led two engineers and one designer to build a dues, student records, and notifications platform for 1,000+ students. Next.js, React, TypeScript, Node.js, MongoDB.</li>
+<li><b>Vertikal, AI travel planner:</b> generates personalized itineraries through conversation, with structured outputs, validation, saved history, and PDF export. React, Node.js, OpenAI API, DeepSeek API.</li>
+<li><b>Klotter, real-time social platform:</b> real-time messaging, personalized timelines, and trending topics. Django REST Framework, Redis, WebSockets.</li>
+<li><b>Security and networking labs:</b> Wazuh SIEM on Ubuntu for endpoint monitoring, alert review, and log analysis; Ubuntu and Kali Linux VMs for SSH, DNS, and network troubleshooting.</li>
+</ul>
+
+<h2>Education &amp; Certifications</h2>
+<ul>
+<li>BSc Computer Science, Edo State University Iyamho (EDSU), 2019 - 2024</li>
+<li>ALX Software Engineering Program, Holberton School, 2021 - 2022</li>
+<li>Google Cybersecurity Certificate, Feb 2026</li>
+<li>ISC2 Certified in Cybersecurity (CC), Oct 2025</li>
+<li>CompTIA Network+ and CompTIA A+, in progress</li>
+</ul>
+</body>
+</html>

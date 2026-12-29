@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f5">
+  <script>
+    (() => {
+      let mode
+      try { mode = localStorage.getItem('jc-theme') } catch {}
+      const dark = mode ? mode === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      document.querySelector('meta[name="theme-color"]').content = dark ? '#151617' : '#f8f8f5'
+      document.documentElement.classList.add('js')
+    })()
+  </script>
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  {{seo}}
+  <link rel="icon" type="image/svg+xml" href="/assets/portfolio-mark.svg">
+  <link rel="icon" sizes="16x16" href="/icon-16.png">
+  <link rel="icon" sizes="32x32" href="/icon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" as="font" href="/assets/manrope.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/styles.css">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body id="top">
+  {{header}}
+  <main id="main" tabindex="-1">{{body}}</main>
+  {{footer}}
+</body>
+</html>

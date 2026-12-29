@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- Source for public/assets/link-preview.jpg. See README.md for how to export it. -->
+<html lang="en" data-theme="dark">
+  <meta charset="utf-8">
+  <title>Link preview</title>
+  <style>
+    @font-face { font-family: Manrope; src: url("../public/assets/manrope.woff2"); font-weight: 200 800; }
+    body { position: relative; width: 1200px; height: 630px; margin: 0; overflow: hidden; background: #151617; color: #f5f4ee; font-family: Manrope, sans-serif; }
+    .text { position: absolute; left: 76px; top: 50%; transform: translateY(-50%); }
+    h1 { margin: 0 0 24px -5px; font-size: 104px; font-weight: 800; line-height: 1; letter-spacing: -0.067em; white-space: nowrap; }
+    h1 span { color: #95acff; }
+    p { margin: 0; font-size: 43px; font-weight: 700; line-height: 1.22; letter-spacing: -0.045em; }
+    em { font-style: normal; color: #95acff; }
+    .art { position: absolute; right: -22px; top: 8px; width: 680px; height: 740px; }
+    .art svg { display: none; }
+    .art canvas { width: 100%; height: 100%; }
+  </style>
+  <div class="text">
+    <h1>Jossy Chidi<span>.</span></h1>
+    <p>Software Engineer<br><em>&amp; Product Builder</em></p>
+  </div>
+  <div class="art"><svg></svg></div>
+  <script type="module">
+    import { createSculpture } from "../src/sculpture.js";
+    // Reduced motion gives one finished, still frame.
+    createSculpture(document.querySelector(".art"), { matches: true, addEventListener() {} })(true);
+  </script>
+</html>

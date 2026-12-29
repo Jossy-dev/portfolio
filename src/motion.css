@@ -1,0 +1,139 @@
+@keyframes reveal {
+  from {
+    clip-path: inset(0 0 100%);
+    transform: translateY(12px);
+  }
+  to {
+    clip-path: inset(0 -5% -8%);
+    transform: none;
+  }
+}
+@keyframes print {
+  from {
+    clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+  }
+  to {
+    clip-path: polygon(0 0, 120% 0, 100% 100%, 0 100%);
+  }
+}
+@keyframes settle {
+  from {
+    opacity: 0.1;
+    translate: 0 12px;
+  }
+  to {
+    opacity: 1;
+    translate: 0;
+  }
+}
+@keyframes draw {
+  from {
+    stroke-dasharray: 420;
+    stroke-dashoffset: 420;
+  }
+  to {
+    stroke-dasharray: 420;
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes signal {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  45% {
+    transform: scaleY(0.28);
+  }
+  75% {
+    transform: scaleY(1.18);
+  }
+}
+@keyframes sweep {
+  to {
+    transform: rotate(1turn);
+  }
+}
+@keyframes disk {
+  0%,
+  70%,
+  100% {
+    transform: none;
+  }
+  35% {
+    transform: translateY(-20px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-group(*) {
+    animation-duration: 0.43s;
+    animation-timing-function: var(--ease);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  .intro h1,
+  .study-top h1 {
+    animation: reveal 0.64s var(--ease);
+  }
+  .role,
+  .summary,
+  .intro .actions,
+  .meta,
+  details[open] > p,
+  nav.is-open {
+    animation: settle 0.5s var(--ease) both;
+  }
+  .summary {
+    animation-delay: 70ms;
+  }
+  .intro .actions,
+  .meta {
+    animation-delay: 120ms;
+  }
+  .ink {
+    animation: print 0.72s var(--ease) both;
+  }
+  .pen path {
+    animation: draw 0.7s 0.32s ease-out both;
+  }
+  .photo-layer {
+    animation: settle 0.75s var(--ease) both;
+  }
+  .running .ribbon {
+    animation: signal 3.6s ease-in-out infinite;
+  }
+  .running .ribbon + .ribbon {
+    animation-delay: 0.5s;
+  }
+  .running .sweep {
+    transform-origin: 320px 200px;
+    animation: sweep 4.5s linear infinite;
+  }
+  .running .disk {
+    animation: disk 3s calc(var(--i) * 160ms) ease-in-out infinite;
+  }
+  .copy.active,
+  .active.flow li {
+    animation: settle 0.55s var(--ease) both;
+  }
+  .active.flow li:nth-child(2) {
+    animation-delay: 0.12s;
+  }
+  .active.flow li:nth-child(3) {
+    animation-delay: 0.24s;
+  }
+  .active.flow li:nth-child(4) {
+    animation-delay: 0.36s;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
