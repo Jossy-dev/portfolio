@@ -287,7 +287,6 @@ nav,
 }
 .mast,
 .heading,
-.demo-head,
 .next {
   justify-content: space-between;
 }
@@ -505,8 +504,7 @@ em {
 .feature:nth-of-type(even) .demo {
   order: 1;
 }
-.eyebrow,
-.demo-head {
+.eyebrow {
   font-size: 0.75rem;
   line-height: 1.6;
   font-weight: 750;
@@ -584,7 +582,6 @@ details a:hover {
   font-size: 1.23rem;
   font-weight: 800;
   letter-spacing: -0.05em;
-  text-transform: none;
   gap: 8px;
 }
 .demo-head img {

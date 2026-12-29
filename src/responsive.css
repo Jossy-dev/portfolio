@@ -69,9 +69,6 @@
   .demo-caption {
     font-size: 0.78rem;
   }
-  .demo-head {
-    font-size: 0.65rem;
-  }
   .row {
     grid-template-columns: 28% 1fr;
   }
@@ -294,9 +291,6 @@
   .demo-head img {
     width: 24px;
     height: 24px;
-  }
-  .demo-head {
-    font-size: 0.625rem;
   }
   .copy .actions {
     margin-top: 12px;

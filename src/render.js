@@ -48,7 +48,7 @@ function demo(p) {
     jostrix: "SET greeting hello",
   }[p.id];
   return `<div class="demo ${p.id}" data-demo="${p.id}">
-    <div class="demo-head"><span><img src="/assets/${p.mark}" width="28" height="28" alt="">${p.name}</span>Simulation</div>
+    <div class="demo-head"><span><img src="/assets/${p.mark}" width="28" height="28" alt="">${p.name}</span></div>
     <svg viewBox="0 0 640 400" class="machine" aria-hidden="true" preserveAspectRatio="${p.id === "callstrix" ? "none" : "xMidYMid slice"}">${artwork(p.id)}</svg>
     <p class="demo-caption" aria-hidden="true">${label}</p>
   </div>`;

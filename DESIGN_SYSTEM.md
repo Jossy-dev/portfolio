@@ -22,4 +22,4 @@ Use the CSS properties in `src/base.css`. The system theme applies until a visit
 - Alternate project artwork and copy on wide screens. At 740px and below, artwork leads each project, the portrait sits above the introduction, and the menu collapses.
 - Use a filled action for the primary destination, a quiet outline for résumé preview and text links elsewhere. Use native disclosures for expandable details. Preserve keyboard focus outlines and 44px minimum control heights.
 - The ink wipe, line drawing and title reveal run once. Product motion loops while a demo is on screen. Use short feedback transitions and the shared easing curve. System reduced motion disables decorative animation, smooth scrolling and pointer depth.
-- Keep all demos clearly labelled. The copy control provides status text and a selection fallback. Contact uses email without a form backend.
+- The copy control provides status text and a selection fallback. Contact uses email without a form backend.
